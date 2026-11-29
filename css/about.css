@@ -1,0 +1,185 @@
+
+/* ABOUT PAGE */
+
+.about-page {
+    padding: 80px 10%;
+}
+
+/* ABOUT HERO */
+
+.about-hero {
+    max-width: 850px;
+    padding: 70px 0 110px;
+}
+
+.section-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #7396BA;
+    margin-bottom: 25px;
+}
+
+.about-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.15;
+    color: #E8F0F8;
+    margin-bottom: 25px;
+}
+
+.about-hero h1 span,
+.story-heading h2 span,
+.interests-heading h2 span,
+.about-outlook h2 span {
+    color: #7396BA;
+}
+
+.about-intro {
+    max-width: 620px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #A5B8CD;
+}
+
+/* MY STORY */
+
+.about-story {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 80px;
+    padding: 70px 0;
+    border-top: 1px solid rgba(220, 232, 243, 0.12);
+}
+
+.story-heading h2,
+.interests-heading h2,
+.about-outlook h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.25;
+    color: #E8F0F8;
+}
+
+.story-content p {
+    font-size: 15px;
+    line-height: 2;
+    color: #A5B8CD;
+    margin-bottom: 22px;
+}
+
+/* INTERESTS */
+
+.about-interests {
+    padding: 80px 0;
+    border-top: 1px solid rgba(220, 232, 243, 0.12);
+}
+
+.interests-heading {
+    max-width: 600px;
+    margin-bottom: 45px;
+}
+
+.interests-heading > p:last-child {
+    color: #A5B8CD;
+    line-height: 1.8;
+    margin-top: 18px;
+}
+
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.interest-card {
+    padding: 30px;
+    min-height: 250px;
+    background: #10243D;
+    border: 1px solid rgba(220, 232, 243, 0.08);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.interest-card:hover {
+    transform: translateY(-6px);
+    border-color: #7396BA;
+}
+
+.interest-number {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    color: #7396BA;
+}
+
+.interest-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: #E8F0F8;
+    margin: 35px 0 15px;
+}
+
+.interest-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #A5B8CD;
+}
+
+/* OUTLOOK */
+
+.about-outlook {
+    padding: 90px 0;
+    border-top: 1px solid rgba(220, 232, 243, 0.12);
+    max-width: 800px;
+}
+
+.about-outlook > p:not(.section-label) {
+    color: #A5B8CD;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-top: 25px;
+}
+
+.about-outlook .outlook-ending {
+    color: #E8F0F8;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-style: italic;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .about-story {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .interest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .interest-card {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-page {
+        padding: 50px 7%;
+    }
+
+    .about-hero {
+        padding: 50px 0 80px;
+    }
+
+    .about-intro {
+        font-size: 16px;
+    }
+
+    .about-story,
+    .about-interests,
+    .about-outlook {
+        padding: 60px 0;
+    }
+}

@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | CVT.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">CVT.</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="experience.html">Experience</a>
+            <a href="development.html">Development</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <main class="contact-page">
+
+        <!-- INTRODUCTION -->
+        <section class="contact-hero">
+            <p class="section-label">GET IN TOUCH</p>
+            <h1>Every connection <span>begins somewhere.</span></h1>
+
+            <p>
+                Have a question, an idea, or an opportunity to share?
+                Feel free to reach out. I'm always open to meaningful
+                conversations and new possibilities.
+            </p>
+        </section>
+
+        <!-- CONTACT CONTENT -->
+        <section class="contact-content">
+
+            <div class="contact-information">
+
+                <p class="section-label">01 / CONTACT INFORMATION</p>
+                <h2>Let's start a <span>conversation.</span></h2>
+
+                <p class="contact-description">
+                    You can reach me through the contact details
+                    and social platforms listed here.
+                </p>
+
+                <div class="contact-details">
+
+                    <div class="contact-item">
+                        <span class="contact-label">EMAIL</span>
+                        <a href="mailto:your.email@example.com">
+                            clistervince@gmail.com
+                        </a>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="contact-label">LOCATION</span>
+                        <p>Manolo Fortich, Bukidnon, Philippines</p>
+                    </div>
+
+                </div>
+
+                <div class="social-section">
+                    <p class="contact-label">FIND ME ELSEWHERE</p>
+
+                    <div class="social-links">
+                        <a href="https://github.com/Buckaroo1369" target="_blank" rel="noopener noreferrer">
+                            GitHub <span>↗</span>
+                        </a>
+
+                        <a href="https://www.facebook.com/share/1FDYzfj2Q5" target="_blank" rel="noopener noreferrer">
+                            Facebook <span>↗</span>
+                        </a>
+
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                            LinkedIn <span>↗</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- MESSAGE FORM -->
+            <div class="contact-form-container">
+
+                <p class="section-label">02 / SEND A MESSAGE</p>
+                <h2>Write something.</h2>
+
+                <form class="contact-form" id="contactForm">
+
+                    <div class="form-group">
+                        <label for="name">Your name</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="What would you like to discuss?"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your message</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="send-button">
+                        Send Message <span>↗</span>
+                    </button>
+
+                    <p class="form-note">
+                        This form currently opens your email application.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- CLOSING -->
+        <section class="contact-ending">
+            <h2>Until our paths <span>cross.</span></h2>
+            <p>Explore. Create. Become.</p>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Clister Vince Autentico Tudtud</p>
+        <p>Explore. Create. Become.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

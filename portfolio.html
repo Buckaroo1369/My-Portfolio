@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | CVT.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">CVT.</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="portfolio.html" class="active">Portfolio</a>
+            <a href="experience.html">Experience</a>
+            <a href="development.html">Development</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="portfolio-page">
+
+        <section class="portfolio-hero">
+            <p class="section-label">SELECTED WORKS & IDEAS</p>
+            <h1>Things I've <span>made and imagined.</span></h1>
+            <p>
+                A collection of projects, experiments, and concepts
+                shaped by curiosity and the process of learning.
+                Some are still works in progress; others represent
+                ideas I hope to develop further.
+            </p>
+        </section>
+
+        <section class="projects-section">
+
+            <div class="projects-header">
+                <div>
+                    <p class="section-label">MY PROJECTS</p>
+                    <h2>Explore the <span>collection.</span></h2>
+                </div>
+
+                <p class="project-count">
+                    A selection of academic and personal work
+                </p>
+            </div>
+
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="systems">Systems</button>
+                <button class="filter-btn" data-filter="concepts">Concepts</button>
+            </div>
+
+            <div class="project-grid">
+
+                <!-- THE ARCHIVE -->
+                <article class="project-card" data-category="concepts">
+                    <div class="project-visual archive-visual">
+                        <span>THE ARCHIVE</span>
+                        <small>NBSC COURSE OUTPUT ARCHIVER</small>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span>01 / ACADEMIC PROJECT</span>
+                            <span class="project-status">Concept</span>
+                        </div>
+
+                        <h3>The Archive</h3>
+
+                        <p>
+                            A proposed digital repository for academic
+                            outputs, designed to preserve and organize
+                            student work for future reference and learning.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Digital Archiving</span>
+                            <span>Education</span>
+                            <span>Web System</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- MYSPACE -->
+                <article class="project-card" data-category="web">
+                    <div class="project-visual myspace-visual">
+                        <span>mySPACE</span>
+                        <small>A PERSONAL MEDIA GALLERY</small>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span>02 / PERSONAL PROJECT</span>
+                            <span class="project-status">In Development</span>
+                        </div>
+
+                        <h3>mySPACE</h3>
+
+                        <p>
+                            A private, offline visual gallery that brings
+                            together personal photography and a local music
+                            player in one portable desktop experience.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Electron</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ONLY PANS -->
+                <article class="project-card" data-category="web">
+                    <div class="project-visual onlypans-visual">
+                        <span>ONLY PANS</span>
+                        <small>BAKED WITH A LITTLE CHARACTER</small>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span>03 / WEBSITE PROJECT</span>
+                            <span class="project-status">Website</span>
+                        </div>
+
+                        <h3>Rene's OnlyPans</h3>
+
+                        <p>
+                            A pastry-themed website concept featuring
+                            product displays, an about page, and an
+                            order page with a warm, minimalist visual identity.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Web Design</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- LOST AND FOUND -->
+                <article class="project-card" data-category="concepts">
+                    <div class="project-visual lostfound-visual">
+                        <span>FOUND.</span>
+                        <small>NBSC LOST & FOUND TRACKER</small>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span>04 / SYSTEM PROPOSAL</span>
+                            <span class="project-status">Concept</span>
+                        </div>
+
+                        <h3>NBSC Lost and Found Tracker</h3>
+
+                        <p>
+                            A proposed website where students can check
+                            updated listings of lost and found items
+                            within the campus.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Information System</span>
+                            <span>Web Platform</span>
+                            <span>Campus Utility</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- JAVA LIBRARY TRACKER -->
+                <article class="project-card" data-category="systems">
+                    <div class="project-visual library-visual">
+                        <span>LIBRARY</span>
+                        <small>BOOK BORROWING SYSTEM</small>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span>05 / ACADEMIC PROJECT</span>
+                            <span class="project-status">Java Project</span>
+                        </div>
+
+                        <h3>Library Borrowing Tracker</h3>
+
+                        <p>
+                            A simple Java desktop application concept
+                            for managing books, borrowing records,
+                            returns, and a queue of pending returns.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Java</span>
+                            <span>OOP</span>
+                            <span>Data Structures</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- BRIDGEit -->
+                <article class="project-card" data-category="concepts">
+                    <div class="project-visual lostfound-visual">
+                        <span>BRIDGEit</span>
+                        <small>PEER LEARNING EXCHANGE FOR IT STUDENTS</small>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span>06 / ACADEMIC PROJECT</span>
+                            <span class="project-status">In Development</span>
+                        </div>
+
+                        <h3>BRIDGEit</h3>
+
+                        <p>
+                            A web-based platform designed to connect 
+                            IT students through peer learning and knowledge sharing. 
+                            It allows students to showcase their technical skills, 
+                            offer tutoring or mentoring, and find fellow students 
+                            who can assist them in learning specific topics.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Information System</span>
+                            <span>Web Platform</span>
+                            <span>Campus Utility</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="portfolio-note">
+                This collection will continue to grow as I learn,
+                experiment, and take on new challenges.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Clister Vince Autentico Tudtud</p>
+        <p>Explore. Create. Become.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
